@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 735" role="img" aria-labelledby="title desc">
+  <title id="title">Golden Prism</title>
+  <desc id="desc">A gold triangular prism logo above the words Golden Prism.</desc>
+  <defs>
+    <linearGradient id="goldBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4d68a"/>
+      <stop offset="0.15" stop-color="#c57b12"/>
+      <stop offset="0.35" stop-color="#f1a611"/>
+      <stop offset="0.58" stop-color="#c2760d"/>
+      <stop offset="0.78" stop-color="#401504"/>
+      <stop offset="1" stop-color="#8e4b0d"/>
+    </linearGradient>
+    <linearGradient id="sideBand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5cf69"/>
+      <stop offset="0.36" stop-color="#b86b0d"/>
+      <stop offset="0.76" stop-color="#2c0e03"/>
+      <stop offset="1" stop-color="#7b3a08"/>
+    </linearGradient>
+    <linearGradient id="textGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0c158"/>
+      <stop offset="0.42" stop-color="#9b560d"/>
+      <stop offset="1" stop-color="#e5ad35"/>
+    </linearGradient>
+    <filter id="softDepth" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="5" dy="5" stdDeviation="0" flood-color="#b37416" flood-opacity="0.75"/>
+      <feDropShadow dx="-2" dy="-1" stdDeviation="0" flood-color="#ffffff" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <g aria-hidden="true">
+    <polygon points="512,49 80,560 129,560" fill="url(#sideBand)"/>
+    <polygon points="512,49 174,560 222,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 275,560 322,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 372,560 420,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 474,560 522,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 576,560 625,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 676,560 724,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 774,560 822,560" fill="url(#goldBand)"/>
+    <polygon points="512,49 874,560 922,560" fill="url(#sideBand)"/>
+  </g>
+
+  <g filter="url(#softDepth)">
+    <text
+      x="512"
+      y="657"
+      text-anchor="middle"
+      fill="url(#textGold)"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="104"
+      font-weight="700"
+      letter-spacing="0"
+      textLength="828"
+      lengthAdjust="spacingAndGlyphs"
+    >GOLDEN PRISM</text>
+    <text
+      x="512"
+      y="657"
+      text-anchor="middle"
+      fill="#080706"
+      font-family="Georgia, 'Times New Roman', serif"
+      font-size="104"
+      font-weight="700"
+      letter-spacing="0"
+      textLength="828"
+      lengthAdjust="spacingAndGlyphs"
+    >GOLDEN PRISM</text>
+  </g>
+</svg>
